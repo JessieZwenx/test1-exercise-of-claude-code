@@ -1,0 +1,22 @@
+ from flask import Flask
+
+    app = Flask(__name__)
+  # Flask Web 应用
+    @app.route('/')
+    def home():laude Code创建的简单Flask Web应用学习项目。
+        return "欢迎使用Flask！这是我用Claude Code创建的第一个应用"
+  ## 项目简介
+    @app.route('/about')
+    def about():个基本路由：
+        return "这是一个学习项目，用于掌握Claude Code和Flask开发"
+  - 关于页面 (`/about`) - 项目说明
+    @app.route('/info')o`) - 个人信息和学习目标
+    def info():
+        return """
+        <h1>个人信息</h1>
+        <p><strong>名字：</strong>Flask学习者</p>装项目依赖：
+        <p><strong>学习目标：</strong>掌握Flask Web开发框架，学会使用Claude Code进行高效开发</p>
+        """
+  pip install -r requirements.txt
+    if __name__ == '__main__':
+        app.run(debug=True)
